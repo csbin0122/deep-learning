@@ -1,0 +1,49 @@
+{
+  "input_elite_clean": 345400,
+  "criterion1_unique_scaffolds": 153804,
+  "independent_counts": {
+    "criterion2_kelder_bbb": 75681,
+    "criterion3_leadlike": 56944,
+    "criterion4_mpo55": 75074
+  },
+  "tier_counts": {
+    "Tier1_3of3": 16821,
+    "Tier2_2of3": 49518,
+    "Tier3_1of3": 58200,
+    "Tier4_0of3": 29265
+  },
+  "figure": "results\\figures\\fig2b_criteria_overlap.png",
+  "saved_files": {
+    "01_기준1_고유스캐폴드_전체_153804개": {
+      "rows": 153804,
+      "parquet": "data\\classified\\01_기준1_고유스캐폴드_전체_153804개.parquet",
+      "csv": "data\\classified\\01_기준1_고유스캐폴드_전체_153804개.csv"
+    },
+    "02_기준2_Kelder_BBB최적구간_75681개": {
+      "rows": 75681,
+      "parquet": "data\\classified\\02_기준2_Kelder_BBB최적구간_75681개.parquet",
+      "csv": "data\\classified\\02_기준2_Kelder_BBB최적구간_75681개.csv"
+    },
+    "03_기준3_LeadLike_QED080_SA30_56944개": {
+      "rows": 56944,
+      "parquet": "data\\classified\\03_기준3_LeadLike_QED080_SA30_56944개.parquet",
+      "csv": "data\\classified\\03_기준3_LeadLike_QED080_SA30_56944개.csv"
+    },
+    "04_기준4_최상위_CNSMPO55_75074개": {
+      "rows": 75074,
+      "parquet": "data\\classified\\04_기준4_최상위_CNSMPO55_75074개.parquet",
+      "csv": "data\\classified\\04_기준4_최상위_CNSMPO55_75074개.csv"
+    },
+    "05_Tier1_기준234_모두만족_교집합_16821개": {
+      "rows": 16821,
+      "parquet": "data\\classified\\05_Tier1_기준234_모두만족_교집합_16821개.parquet",
+      "csv": "data\\classified\\05_Tier1_기준234_모두만족_교집합_16821개.csv",
+      "xlsx": "data\\classified\\05_Tier1_기준234_모두만족_교집합_16821개.xlsx"
+    },
+    "06_Tier2_기준2개만족_49518개": {
+      "rows": 49518,
+      "parquet": "data\\classified\\06_Tier2_기준2개만족_49518개.parquet",
+      "csv": "data\\classified\\06_Tier2_기준2개만족_49518개.csv"
+    }
+  }
+}

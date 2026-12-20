@@ -1,0 +1,186 @@
+{
+  "exhaustiveness": 8,
+  "seed": 42,
+  "receptors": [
+    {
+      "target": "NLRP3",
+      "category": "Main",
+      "pdb_id": "7ALV",
+      "resolution_A": 2.83,
+      "ref_ligand": "RM5",
+      "heavy_atoms": 29,
+      "cofactors_kept": "ADP",
+      "vina_dG_ref": -9.358,
+      "LE_ref": 0.323,
+      "redocking_rmsd_A": 0.79,
+      "validation": "PASS",
+      "center_x": 16.756,
+      "center_y": 35.449,
+      "center_z": 125.714,
+      "size_x": 20.0,
+      "size_y": 20.4,
+      "size_z": 20.0,
+      "receptor_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\NLRP3_7ALV_receptor.pdb",
+      "receptor_pdbqt": "data\\stage3_0_단백질전처리_재도킹검증\\NLRP3_7ALV_receptor.pdbqt",
+      "ref_ligand_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\NLRP3_7ALV_RM5_ref_ligand.pdb"
+    },
+    {
+      "target": "OGA",
+      "category": "Main",
+      "pdb_id": "5M7S",
+      "resolution_A": 2.4,
+      "ref_ligand": "NHT",
+      "heavy_atoms": 16,
+      "cofactors_kept": "",
+      "vina_dG_ref": -7.164,
+      "LE_ref": 0.448,
+      "redocking_rmsd_A": 2.252,
+      "validation": "BORDERLINE_POLAR",
+      "center_x": -15.944,
+      "center_y": 2.495,
+      "center_z": 38.378,
+      "size_x": 20.0,
+      "size_y": 20.0,
+      "size_z": 20.0,
+      "receptor_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\OGA_5M7S_receptor.pdb",
+      "receptor_pdbqt": "data\\stage3_0_단백질전처리_재도킹검증\\OGA_5M7S_receptor.pdbqt",
+      "ref_ligand_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\OGA_5M7S_NHT_ref_ligand.pdb"
+    },
+    {
+      "target": "RIPK1",
+      "category": "Main",
+      "pdb_id": "4ITJ",
+      "resolution_A": 1.8,
+      "ref_ligand": "1HX",
+      "heavy_atoms": 21,
+      "cofactors_kept": "",
+      "vina_dG_ref": -9.273,
+      "LE_ref": 0.442,
+      "redocking_rmsd_A": 0.389,
+      "validation": "PASS",
+      "center_x": 19.606,
+      "center_y": -3.269,
+      "center_z": 53.846,
+      "size_x": 20.0,
+      "size_y": 20.0,
+      "size_z": 20.0,
+      "receptor_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\RIPK1_4ITJ_receptor.pdb",
+      "receptor_pdbqt": "data\\stage3_0_단백질전처리_재도킹검증\\RIPK1_4ITJ_receptor.pdbqt",
+      "ref_ligand_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\RIPK1_4ITJ_1HX_ref_ligand.pdb"
+    },
+    {
+      "target": "CSF1R",
+      "category": "Main",
+      "pdb_id": "6T2W",
+      "resolution_A": 1.7,
+      "ref_ligand": "M9T",
+      "heavy_atoms": 28,
+      "cofactors_kept": "",
+      "vina_dG_ref": -10.01,
+      "LE_ref": 0.358,
+      "redocking_rmsd_A": 0.347,
+      "validation": "PASS",
+      "center_x": 21.981,
+      "center_y": 18.905,
+      "center_z": -6.161,
+      "size_x": 20.0,
+      "size_y": 20.0,
+      "size_z": 20.0,
+      "receptor_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\CSF1R_6T2W_receptor.pdb",
+      "receptor_pdbqt": "data\\stage3_0_단백질전처리_재도킹검증\\CSF1R_6T2W_receptor.pdbqt",
+      "ref_ligand_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\CSF1R_6T2W_M9T_ref_ligand.pdb"
+    },
+    {
+      "target": "HexB",
+      "category": "Off-target",
+      "pdb_id": "1NOW",
+      "resolution_A": 2.2,
+      "ref_ligand": "IFG",
+      "heavy_atoms": 14,
+      "cofactors_kept": "",
+      "vina_dG_ref": -7.289,
+      "LE_ref": 0.521,
+      "redocking_rmsd_A": 0.812,
+      "validation": "PASS",
+      "center_x": 6.46,
+      "center_y": 22.665,
+      "center_z": 35.431,
+      "size_x": 20.0,
+      "size_y": 20.0,
+      "size_z": 20.0,
+      "receptor_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\HexB_1NOW_receptor.pdb",
+      "receptor_pdbqt": "data\\stage3_0_단백질전처리_재도킹검증\\HexB_1NOW_receptor.pdbqt",
+      "ref_ligand_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\HexB_1NOW_IFG_ref_ligand.pdb"
+    },
+    {
+      "target": "cKIT",
+      "category": "Off-target",
+      "pdb_id": "1T46",
+      "resolution_A": 1.6,
+      "ref_ligand": "STI",
+      "heavy_atoms": 37,
+      "cofactors_kept": "",
+      "vina_dG_ref": -14.8,
+      "LE_ref": 0.4,
+      "redocking_rmsd_A": 0.214,
+      "validation": "PASS",
+      "center_x": 26.181,
+      "center_y": 26.061,
+      "center_z": 40.364,
+      "size_x": 20.0,
+      "size_y": 20.0,
+      "size_z": 27.2,
+      "receptor_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\cKIT_1T46_receptor.pdb",
+      "receptor_pdbqt": "data\\stage3_0_단백질전처리_재도킹검증\\cKIT_1T46_receptor.pdbqt",
+      "ref_ligand_pdb": "data\\stage3_0_단백질전처리_재도킹검증\\cKIT_1T46_STI_ref_ligand.pdb"
+    }
+  ],
+  "speed_benchmark": {
+    "prep_sec_per_mol_1thread": 0.21,
+    "dock_sec_per_mol_exh8": 17.59,
+    "tier1_1489_x_4targets_est_min": 1746.1,
+    "tier2_3386_x_4targets_est_min": 3970.6,
+    "sample_nlrp3_scores": [
+      {
+        "chembl_id": "CHEMBL4963837",
+        "vina_nlrp3": -6.851
+      },
+      {
+        "chembl_id": "CHEMBL1355175",
+        "vina_nlrp3": -7.229
+      },
+      {
+        "chembl_id": "CHEMBL3552528",
+        "vina_nlrp3": -8.144
+      },
+      {
+        "chembl_id": "CHEMBL5022635",
+        "vina_nlrp3": -7.532
+      },
+      {
+        "chembl_id": "CHEMBL3550473",
+        "vina_nlrp3": -7.836
+      },
+      {
+        "chembl_id": "CHEMBL4554155",
+        "vina_nlrp3": -7.197
+      },
+      {
+        "chembl_id": "CHEMBL4542261",
+        "vina_nlrp3": -7.263
+      },
+      {
+        "chembl_id": "CHEMBL4900614",
+        "vina_nlrp3": -6.455
+      },
+      {
+        "chembl_id": "CHEMBL4940669",
+        "vina_nlrp3": -7.142
+      },
+      {
+        "chembl_id": "CHEMBL4905708",
+        "vina_nlrp3": -6.924
+      }
+    ]
+  }
+}

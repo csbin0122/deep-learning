@@ -1,0 +1,92 @@
+{
+  "NLRP3": {
+    "pdb_id": "7ALV",
+    "category": "Main",
+    "receptor_pdb": "NLRP3_7ALV_receptor.pdb",
+    "receptor_pdbqt": "NLRP3_7ALV_receptor.pdbqt",
+    "center_x": 16.756,
+    "center_y": 35.449,
+    "center_z": 125.714,
+    "size_x": 20.0,
+    "size_y": 20.4,
+    "size_z": 20.0,
+    "volume_A3": 8160.8
+  },
+  "OGA": {
+    "pdb_id": "5M7S",
+    "category": "Main",
+    "receptor_pdb": "OGA_5M7S_receptor.pdb",
+    "receptor_pdbqt": "OGA_5M7S_receptor.pdbqt",
+    "center_x": -15.944,
+    "center_y": 2.495,
+    "center_z": 38.378,
+    "size_x": 20.0,
+    "size_y": 20.0,
+    "size_z": 20.0,
+    "volume_A3": 8000.0
+  },
+  "RIPK1": {
+    "pdb_id": "4ITJ",
+    "category": "Main",
+    "receptor_pdb": "RIPK1_4ITJ_receptor.pdb",
+    "receptor_pdbqt": "RIPK1_4ITJ_receptor.pdbqt",
+    "center_x": 19.606,
+    "center_y": -3.269,
+    "center_z": 53.846,
+    "size_x": 20.0,
+    "size_y": 20.0,
+    "size_z": 20.0,
+    "volume_A3": 8000.0
+  },
+  "CSF1R": {
+    "pdb_id": "6T2W",
+    "category": "Main",
+    "receptor_pdb": "CSF1R_6T2W_receptor.pdb",
+    "receptor_pdbqt": "CSF1R_6T2W_receptor.pdbqt",
+    "center_x": 21.981,
+    "center_y": 18.905,
+    "center_z": -6.161,
+    "size_x": 20.0,
+    "size_y": 20.0,
+    "size_z": 20.0,
+    "volume_A3": 8000.0
+  },
+  "HexB": {
+    "pdb_id": "1NOW",
+    "category": "Off-target",
+    "receptor_pdb": "HexB_1NOW_receptor.pdb",
+    "receptor_pdbqt": "HexB_1NOW_receptor.pdbqt",
+    "center_x": 6.46,
+    "center_y": 22.665,
+    "center_z": 35.431,
+    "size_x": 20.0,
+    "size_y": 20.0,
+    "size_z": 20.0,
+    "volume_A3": 8000.0
+  },
+  "cKIT": {
+    "pdb_id": "1T46",
+    "category": "Off-target",
+    "receptor_pdb": "cKIT_1T46_receptor.pdb",
+    "receptor_pdbqt": "cKIT_1T46_receptor.pdbqt",
+    "center_x": 26.181,
+    "center_y": 26.061,
+    "center_z": 40.364,
+    "size_x": 20.0,
+    "size_y": 20.0,
+    "size_z": 27.2,
+    "volume_A3": 10890.4
+  },
+  "CA2": {
+    "pdb_id": "3HS4",
+    "category": "Off-target",
+    "receptor_pdb": "CA2_3HS4_receptor.pdb",
+    "receptor_pdbqt": "CA2_3HS4_receptor.pdbqt",
+    "center_x": -5.407,
+    "center_y": 3.079,
+    "center_z": 15.029,
+    "size_x": 20.0,
+    "size_y": 20.0,
+    "size_z": 20.0
+  }
+}

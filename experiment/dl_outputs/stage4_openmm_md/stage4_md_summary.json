@@ -1,0 +1,42 @@
+[
+  {
+    "job_name": "MD1_CSF1R_R4_1115",
+    "target": "CSF1R",
+    "analog_id": "R4_1115",
+    "parent_seed_id": "GrpA_CSF1R_S1",
+    "smiles": "CCOC(=O)C1CCN(c2nc(C)nc3c2CCOCC3)CC1",
+    "gnina_CNNaff": 7.3664,
+    "forcefield": "AMBER14-SB + OpenFF-2.1.0-Sage + TIP3P (4 fs HMR)",
+    "sim_time_ns": 5.0,
+    "elapsed_min": 51.41,
+    "mean_CA_RMSD_A": 1.623,
+    "sd_CA_RMSD_A": 0.162,
+    "mean_Lig_RMSD_A": 80.523,
+    "sd_Lig_RMSD_A": 0.475,
+    "max_Lig_RMSD_A": 81.834,
+    "mean_Rg_A": 19.631,
+    "mean_polar_hbonds": 1.54,
+    "pct_frames_hbond_ge1": 92.1,
+    "stability_verdict": "FLEXIBLE"
+  },
+  {
+    "job_name": "MD2_RIPK1_R4_0871",
+    "target": "RIPK1",
+    "analog_id": "R4_0871",
+    "parent_seed_id": "GrpA_Dual_RIPK1_CSF1R_S1",
+    "smiles": "O=C(Cc1ccccc1F)NCCc1nnc2n1CCCCC2",
+    "gnina_CNNaff": 7.582,
+    "forcefield": "AMBER14-SB + OpenFF-2.1.0-Sage + TIP3P (4 fs HMR)",
+    "sim_time_ns": 5.0,
+    "elapsed_min": 48.24,
+    "mean_CA_RMSD_A": 2.14,
+    "sd_CA_RMSD_A": 0.134,
+    "mean_Lig_RMSD_A": 78.515,
+    "sd_Lig_RMSD_A": 0.274,
+    "max_Lig_RMSD_A": 79.168,
+    "mean_Rg_A": 19.506,
+    "mean_polar_hbonds": 2.33,
+    "pct_frames_hbond_ge1": 100.0,
+    "stability_verdict": "FLEXIBLE"
+  }
+]

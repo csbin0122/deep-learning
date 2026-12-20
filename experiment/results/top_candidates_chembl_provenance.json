@@ -1,0 +1,64 @@
+[
+  {
+    "chembl_id": "CHEMBL3476787",
+    "max_phase": null,
+    "pref_name": null,
+    "total_chembl_activities": 23,
+    "hepg2_inhibition_pct_values": [
+      "-4.93"
+    ],
+    "tested_on_alzheimers_targets_before": false,
+    "summary_note": "Novel to AD targets; non-promiscuous library compound; real HepG2 cytotoxicity inactive (['-4.93']%)"
+  },
+  {
+    "chembl_id": "CHEMBL4908026",
+    "max_phase": null,
+    "pref_name": null,
+    "total_chembl_activities": 2,
+    "hepg2_inhibition_pct_values": [],
+    "tested_on_alzheimers_targets_before": false,
+    "summary_note": "Novel to AD targets; non-promiscuous library compound"
+  },
+  {
+    "chembl_id": "CHEMBL4898135",
+    "max_phase": null,
+    "pref_name": null,
+    "total_chembl_activities": 2,
+    "hepg2_inhibition_pct_values": [],
+    "tested_on_alzheimers_targets_before": false,
+    "summary_note": "Novel to AD targets; non-promiscuous library compound"
+  },
+  {
+    "chembl_id": "CHEMBL3453195",
+    "max_phase": null,
+    "pref_name": null,
+    "total_chembl_activities": 24,
+    "hepg2_inhibition_pct_values": [
+      "-18.4"
+    ],
+    "tested_on_alzheimers_targets_before": false,
+    "summary_note": "Novel to AD targets; non-promiscuous library compound; real HepG2 cytotoxicity inactive (['-18.4']%)"
+  },
+  {
+    "chembl_id": "CHEMBL3450036",
+    "max_phase": null,
+    "pref_name": null,
+    "total_chembl_activities": 25,
+    "hepg2_inhibition_pct_values": [
+      "-5.03"
+    ],
+    "tested_on_alzheimers_targets_before": false,
+    "summary_note": "Novel to AD targets; non-promiscuous library compound; real HepG2 cytotoxicity inactive (['-5.03']%)"
+  },
+  {
+    "chembl_id": "CHEMBL3483093",
+    "max_phase": null,
+    "pref_name": null,
+    "total_chembl_activities": 26,
+    "hepg2_inhibition_pct_values": [
+      "-1.42"
+    ],
+    "tested_on_alzheimers_targets_before": false,
+    "summary_note": "Novel to AD targets; non-promiscuous library compound; real HepG2 cytotoxicity inactive (['-1.42']%)"
+  }
+]

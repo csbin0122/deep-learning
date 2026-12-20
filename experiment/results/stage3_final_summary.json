@@ -1,0 +1,50 @@
+{
+  "total_docked_unidock": 5018,
+  "tier1_oral_docked": 1489,
+  "tier2_oral_docked": 3386,
+  "adc_rescue_docked": 143,
+  "gnina_unique_compounds_evaluated": 306,
+  "gnina_total_target_pairs_evaluated": 800,
+  "internal_diversity_gnina_pool": 0.8191,
+  "internal_diversity_final_winners": 0.8466,
+  "best_dual_target_pair": "RIPK1+CSF1R",
+  "winners_count": 4,
+  "winners_preview": [
+    {
+      "selected_strategy": "Strategy3_NLRP3_Neuroinflammation",
+      "chembl_id": "CHEMBL3476787",
+      "source_group": "Tier2_Oral",
+      "cns_mpo": 5.857,
+      "BBB_Martins": 0.8805000185966492,
+      "DILI": 0.4431000053882599,
+      "hERG": 0.40209999680519104
+    },
+    {
+      "selected_strategy": "Strategy1A_Selective_OGA_vs_HexB",
+      "chembl_id": "CHEMBL4908026",
+      "source_group": "Tier1_Oral",
+      "cns_mpo": 5.854,
+      "BBB_Martins": 0.9825999736785889,
+      "DILI": 0.4032999873161316,
+      "hERG": 0.4023999869823456
+    },
+    {
+      "selected_strategy": "Strategy1B_Selective_CSF1R_vs_cKIT",
+      "chembl_id": "CHEMBL4898135",
+      "source_group": "Tier1_Oral",
+      "cns_mpo": 5.662,
+      "BBB_Martins": 0.9818000197410583,
+      "DILI": 0.22779999673366547,
+      "hERG": 0.3156000077724457
+    },
+    {
+      "selected_strategy": "Strategy2_DualTarget_RIPK1+CSF1R",
+      "chembl_id": "CHEMBL3453195",
+      "source_group": "Tier1_Oral",
+      "cns_mpo": 5.75,
+      "BBB_Martins": 0.9638000130653381,
+      "DILI": 0.47369998693466187,
+      "hERG": 0.4652999937534332
+    }
+  ]
+}

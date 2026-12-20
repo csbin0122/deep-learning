@@ -1,0 +1,415 @@
+{
+  "version": "v2_final_6targets",
+  "targets": [
+    {
+      "key": "NLRP3",
+      "category": "Main",
+      "axis": "Neuroinflammation (NLRP3 Inflammasome)",
+      "pdb_id": "7ALV",
+      "uniprot": "Q96P20",
+      "role": "Strategy 3 (Next-gen Neuroinflammation core) + Strategy 2 (Dual-target)",
+      "expected_ligand": "RM5",
+      "keep_cofactors": [
+        "ADP",
+        "MG"
+      ],
+      "prep_note": "Buried allosteric pocket in NACHT domain; remove HOH & RM5, KEEP structural ADP",
+      "pdb_path": "data\\raw\\pdb\\7ALV.pdb",
+      "resolution_A": 2.83,
+      "method": "X-RAY DIFFRACTION",
+      "title": "Crystal Structure of NLRP3 NACHT domain in complex with a potent inhibitor",
+      "chembl_target_id": "CHEMBL1741208",
+      "ic50_ki_activities": 1450,
+      "chains": [
+        "A"
+      ],
+      "cofactors_present": [
+        "ADP"
+      ],
+      "ligand": {
+        "resname": "RM5",
+        "chain": "A",
+        "resseq": 701,
+        "heavy_atoms": 29,
+        "approx_mw": 457.1,
+        "extracted_pdb": "data\\raw\\pdb\\7ALV_RM5_chainA_ligand.pdb"
+      },
+      "docking_box": {
+        "center_x": 16.756,
+        "center_y": 35.449,
+        "center_z": 125.714,
+        "size_x": 20.0,
+        "size_y": 20.4,
+        "size_z": 20.0,
+        "volume_A3": 8160.8
+      },
+      "pocket_profile": {
+        "radius_A": 5.0,
+        "residue_count": 26,
+        "hydrophobic_pct": 61.5,
+        "polar_pct": 15.4,
+        "charged_pct": 15.4,
+        "sample_residues": [
+          "GLY226(A)",
+          "ALA227(A)",
+          "ALA228(A)",
+          "GLY229(A)",
+          "ARG351(A)",
+          "PRO352(A)",
+          "VAL353(A)",
+          "MET408(A)",
+          "PHE410(A)",
+          "ILE411(A)",
+          "LEU413(A)",
+          "VAL414(A)"
+        ]
+      },
+      "all_ligands_detected": [
+        {
+          "resname": "RM5",
+          "chain": "A",
+          "heavy_atoms": 29
+        }
+      ]
+    },
+    {
+      "key": "OGA",
+      "category": "Main",
+      "axis": "Tau Protection (O-GlcNAcylation)",
+      "pdb_id": "5M7S",
+      "uniprot": "O60502",
+      "role": "Strategy 1 (Selectivity vs HexB) + Strategy 2 (Dual-target)",
+      "expected_ligand": null,
+      "keep_cofactors": [],
+      "prep_note": "Biological homodimer (Chains A+B) retained to preserve active-site lid; remove HOH & NHT",
+      "pdb_path": "data\\raw\\pdb\\5M7S.pdb",
+      "resolution_A": 2.4,
+      "method": "X-RAY DIFFRACTION",
+      "title": "Structure of human O-GlcNAc hydrolase with bound transition state analog ThiametG",
+      "chembl_target_id": "CHEMBL5921",
+      "ic50_ki_activities": 1312,
+      "chains": [
+        "A",
+        "B"
+      ],
+      "cofactors_present": [],
+      "ligand": {
+        "resname": "NHT",
+        "chain": "A",
+        "resseq": 1001,
+        "heavy_atoms": 16,
+        "approx_mw": 250.3,
+        "extracted_pdb": "data\\raw\\pdb\\5M7S_NHT_chainA_ligand.pdb"
+      },
+      "docking_box": {
+        "center_x": -15.944,
+        "center_y": 2.495,
+        "center_z": 38.378,
+        "size_x": 20.0,
+        "size_y": 20.0,
+        "size_z": 20.0,
+        "volume_A3": 8000.0
+      },
+      "pocket_profile": {
+        "radius_A": 5.0,
+        "residue_count": 17,
+        "hydrophobic_pct": 47.1,
+        "polar_pct": 23.5,
+        "charged_pct": 23.5,
+        "sample_residues": [
+          "GLY67(A)",
+          "PHE68(A)",
+          "TYR69(A)",
+          "LYS98(A)",
+          "ASP174(A)",
+          "ASP175(A)",
+          "CYS215(A)",
+          "TYR219(A)",
+          "THR250(A)",
+          "VAL254(A)",
+          "VAL255(A)",
+          "TRP278(A)"
+        ]
+      },
+      "all_ligands_detected": [
+        {
+          "resname": "NHT",
+          "chain": "A",
+          "heavy_atoms": 16
+        },
+        {
+          "resname": "NHT",
+          "chain": "B",
+          "heavy_atoms": 16
+        }
+      ]
+    },
+    {
+      "key": "RIPK1",
+      "category": "Main",
+      "axis": "Neuronal Death (Necroptosis)",
+      "pdb_id": "4ITJ",
+      "uniprot": "Q13546",
+      "role": "Strategy 2 (Dual-target kinase/PANoptosis synergy)",
+      "expected_ligand": null,
+      "keep_cofactors": [],
+      "prep_note": "Distinct DLG-out allosteric hydrophobic pocket; remove HOH & Necrostatin-4",
+      "pdb_path": "data\\raw\\pdb\\4ITJ.pdb",
+      "resolution_A": 1.8,
+      "method": "X-RAY DIFFRACTION",
+      "title": "Crystal structure of RIP1 kinase in complex with necrostatin-4",
+      "chembl_target_id": "CHEMBL5464",
+      "ic50_ki_activities": 6402,
+      "chains": [
+        "A",
+        "B"
+      ],
+      "cofactors_present": [],
+      "ligand": {
+        "resname": "1HX",
+        "chain": "A",
+        "resseq": 301,
+        "heavy_atoms": 21,
+        "approx_mw": 321.9,
+        "extracted_pdb": "data\\raw\\pdb\\4ITJ_1HX_chainA_ligand.pdb"
+      },
+      "docking_box": {
+        "center_x": 19.606,
+        "center_y": -3.269,
+        "center_z": 53.846,
+        "size_x": 20.0,
+        "size_y": 20.0,
+        "size_z": 20.0,
+        "volume_A3": 8000.0
+      },
+      "pocket_profile": {
+        "radius_A": 5.0,
+        "residue_count": 20,
+        "hydrophobic_pct": 75.0,
+        "polar_pct": 10.0,
+        "charged_pct": 15.0,
+        "sample_residues": [
+          "LYS45(A)",
+          "MET67(A)",
+          "LEU70(A)",
+          "VAL75(A)",
+          "VAL76(A)",
+          "LYS77(A)",
+          "LEU78(A)",
+          "LEU90(A)",
+          "VAL91(A)",
+          "MET92(A)",
+          "LEU129(A)",
+          "VAL134(A)"
+        ]
+      },
+      "all_ligands_detected": [
+        {
+          "resname": "1HX",
+          "chain": "A",
+          "heavy_atoms": 21
+        },
+        {
+          "resname": "1HX",
+          "chain": "B",
+          "heavy_atoms": 21
+        }
+      ]
+    },
+    {
+      "key": "CSF1R",
+      "category": "Main",
+      "axis": "Microglial Immunity (Kinase)",
+      "pdb_id": "6T2W",
+      "uniprot": "P07333",
+      "role": "Strategy 1 (Selectivity vs c-KIT) + Strategy 2 (Dual-target with RIPK1)",
+      "expected_ligand": null,
+      "keep_cofactors": [],
+      "prep_note": "Upgraded from 8JOT (RMSD 4.21 A) to 6T2W (1.70 A, redocking RMSD 0.347 A) for high docking accuracy",
+      "pdb_path": "data\\raw\\pdb\\6T2W.pdb",
+      "resolution_A": 1.7,
+      "method": "X-RAY DIFFRACTION",
+      "title": "Crystal structure of the CSF1R kinase domain with a dihydropurinone inhibitor (compound 4)",
+      "chembl_target_id": "CHEMBL1844",
+      "ic50_ki_activities": 5194,
+      "chains": [
+        "A"
+      ],
+      "cofactors_present": [],
+      "ligand": {
+        "resname": "M9T",
+        "chain": "A",
+        "heavy_atoms": 28,
+        "extracted_pdb": "data\\raw\\pdb\\6T2W_M9T_chainA_ligand.pdb"
+      },
+      "docking_box": {
+        "center_x": 21.981,
+        "center_y": 18.905,
+        "center_z": -6.161,
+        "size_x": 20.0,
+        "size_y": 20.0,
+        "size_z": 20.0,
+        "volume_A3": 8000.0
+      },
+      "pocket_profile": {
+        "radius_A": 5.0,
+        "residue_count": 18,
+        "hydrophobic_pct": 44.4,
+        "polar_pct": 16.7,
+        "charged_pct": 27.8
+      },
+      "all_ligands_detected": [
+        {
+          "resname": "UKI",
+          "chain": "A",
+          "heavy_atoms": 34
+        }
+      ]
+    },
+    {
+      "key": "HexB",
+      "category": "Off-target",
+      "axis": "Off-target of OGA (Lysosomal Storage Toxicity)",
+      "pdb_id": "1NOW",
+      "uniprot": "P07686",
+      "role": "Strategy 1 Counter-screen for OGA top hits (avoid Sandhoff-like lysosomal toxicity)",
+      "expected_ligand": null,
+      "keep_cofactors": [],
+      "prep_note": "Homologous GH20 hexosaminidase pocket; counter-screen OGA top hits",
+      "pdb_path": "data\\raw\\pdb\\1NOW.pdb",
+      "resolution_A": 2.2,
+      "method": "X-RAY DIFFRACTION",
+      "title": "Human lysosomal beta-hexosaminidase isoform B in complex with (2R,3R,4S,5R)-2-Acetamido-3,4-Dihydroxy-5-Hydroxymethyl-Piperidinium Chloride (GalNAc-isofagomine)",
+      "chembl_target_id": "CHEMBL5877",
+      "ic50_ki_activities": 70,
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cofactors_present": [],
+      "ligand": {
+        "resname": "IFG",
+        "chain": "A",
+        "resseq": 557,
+        "heavy_atoms": 14,
+        "approx_mw": 206.2,
+        "extracted_pdb": "data\\raw\\pdb\\1NOW_IFG_chainA_ligand.pdb"
+      },
+      "docking_box": {
+        "center_x": 6.46,
+        "center_y": 22.665,
+        "center_z": 35.431,
+        "size_x": 20.0,
+        "size_y": 20.0,
+        "size_z": 20.0,
+        "volume_A3": 8000.0
+      },
+      "pocket_profile": {
+        "radius_A": 5.0,
+        "residue_count": 12,
+        "hydrophobic_pct": 41.7,
+        "polar_pct": 8.3,
+        "charged_pct": 50.0,
+        "sample_residues": [
+          "ARG211(A)",
+          "ASP240(A)",
+          "HIS294(A)",
+          "ASP354(A)",
+          "GLU355(A)",
+          "TRP405(A)",
+          "TRP424(A)",
+          "TYR450(A)",
+          "ASP452(A)",
+          "LEU453(A)",
+          "TRP489(A)",
+          "GLU491(A)"
+        ]
+      },
+      "all_ligands_detected": [
+        {
+          "resname": "IFG",
+          "chain": "A",
+          "heavy_atoms": 14
+        },
+        {
+          "resname": "IFG",
+          "chain": "B",
+          "heavy_atoms": 14
+        }
+      ]
+    },
+    {
+      "key": "cKIT",
+      "category": "Off-target",
+      "axis": "Off-target of CSF1R (Myelosuppression Toxicity)",
+      "pdb_id": "1T46",
+      "uniprot": "P10721",
+      "role": "Strategy 1 Counter-screen for CSF1R top hits (avoid bone marrow toxicity)",
+      "expected_ligand": "STI",
+      "keep_cofactors": [],
+      "prep_note": "Homologous Type III RTK kinase domain; counter-screen CSF1R top hits",
+      "pdb_path": "data\\raw\\pdb\\1T46.pdb",
+      "resolution_A": 1.6,
+      "method": "X-RAY DIFFRACTION",
+      "title": "STRUCTURAL BASIS FOR THE AUTOINHIBITION AND STI-571 INHIBITION OF C-KIT TYROSINE KINASE",
+      "chembl_target_id": "CHEMBL1936",
+      "ic50_ki_activities": 8703,
+      "chains": [
+        "A"
+      ],
+      "cofactors_present": [],
+      "ligand": {
+        "resname": "STI",
+        "chain": "A",
+        "resseq": 3,
+        "heavy_atoms": 37,
+        "approx_mw": 519.8,
+        "extracted_pdb": "data\\raw\\pdb\\1T46_STI_chainA_ligand.pdb"
+      },
+      "docking_box": {
+        "center_x": 26.181,
+        "center_y": 26.061,
+        "center_z": 40.364,
+        "size_x": 20.0,
+        "size_y": 20.0,
+        "size_z": 27.2,
+        "volume_A3": 10890.4
+      },
+      "pocket_profile": {
+        "radius_A": 5.0,
+        "residue_count": 29,
+        "hydrophobic_pct": 58.6,
+        "polar_pct": 17.2,
+        "charged_pct": 20.7,
+        "sample_residues": [
+          "LEU595(A)",
+          "VAL603(A)",
+          "ALA621(A)",
+          "VAL622(A)",
+          "LYS623(A)",
+          "GLU640(A)",
+          "VAL643(A)",
+          "LEU644(A)",
+          "LEU647(A)",
+          "ILE653(A)",
+          "VAL654(A)",
+          "VAL668(A)"
+        ]
+      },
+      "all_ligands_detected": [
+        {
+          "resname": "STI",
+          "chain": "A",
+          "heavy_atoms": 37
+        }
+      ]
+    }
+  ],
+  "sequence_identities": {
+    "OGA_vs_HexB_seq_identity_pct": 21.7,
+    "CSF1R_vs_cKIT_seq_identity_pct": 69.7,
+    "RIPK1_vs_CSF1R_seq_identity_pct": 36.4
+  }
+}

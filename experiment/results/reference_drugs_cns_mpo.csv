@@ -1,0 +1,8 @@
+﻿name,role,smiles,MW,LogP,cLogD_est,TPSA,HBD,HBA,basic_pKa_est,cns_mpo,QED,SA_Score,PAINS,Brenk
+Donepezil,Approved AChE inhibitor,COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2,379.5,4.361,2.75,38.77,0,4,9.0,4.244,0.7475,2.677,0,0
+Rivastigmine,Approved AChE/BuChE inhibitor,CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1,250.34,2.76,1.149,32.78,0,3,9.0,5.139,0.8234,2.672,0,0
+Galantamine,Approved AChE inhibitor,COc1ccc2c3c1O[C@H]1C[C@@H](O)C=C[C@@]31CCN(C)C2,287.36,1.85,0.24,41.93,1,4,9.0,5.25,0.8005,4.227,0,1
+Memantine,Approved NMDA antagonist,CC12CC3CC(C)(C1)CC(N)(C3)C2,179.31,2.694,0.292,26.02,1,1,9.8,4.151,0.6076,5.136,0,0
+Tacrine,Withdrawn AChE inhibitor (DILI),Nc1c2c(nc3ccccc13)CCCC2,198.27,2.696,2.696,38.91,1,2,5.2,5.348,0.7065,2.015,0,0
+Verubecestat,Clinical BACE1 inhibitor,C[C@@]1(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CC(=O)N(C)C(=N)N1,373.36,2.214,-2.886,98.18,3,4,12.5,3.882,0.7683,3.418,0,1
+MCC950,Reference NLRP3 inhibitor,CC(C)c1cc2c(cc1NC(=O)NS(=O)(=O)c1cc(C(C)(C)O)sc1)CC2,408.55,3.708,3.708,95.5,3,5,4.6,3.512,0.7027,2.949,0,0

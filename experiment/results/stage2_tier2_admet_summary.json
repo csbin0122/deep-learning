@@ -1,0 +1,42 @@
+{
+  "tag": "Tier2",
+  "input_file": "data\\classified\\06_Tier2_기준2개만족_49518개.parquet",
+  "input_count": 49518,
+  "thresholds": {
+    "BBB_Martins_min": 0.7,
+    "Pgp_Broccatelli_max": 0.5,
+    "DILI_max": 0.5,
+    "hERG_max": 0.5,
+    "AMES_max": 0.5,
+    "Solubility_AqSolDB_min": -4.5,
+    "CYP_inhib_max": 2
+  },
+  "step_counts": {
+    "pass_bbb": 47317,
+    "pass_bbb_pgp": 42608,
+    "pass_bbb_pgp_dili": 13060,
+    "pass_bbb_pgp_dili_herg": 4348,
+    "pass_bbb_pgp_dili_herg_ames": 3410,
+    "pass_oral_cns_final": 3386,
+    "adc_rescue_pool_low_bbb_safe": 135
+  },
+  "passed_means": {
+    "BBB_Martins": 0.9262,
+    "Pgp_Broccatelli": 0.0538,
+    "DILI": 0.3147,
+    "hERG": 0.3078,
+    "AMES": 0.2374,
+    "Solubility_AqSolDB": -1.6754,
+    "cns_admet_score": 0.8329
+  },
+  "elapsed_seconds": 2694.48,
+  "out_dir": "data\\stage2_Tier2_2of3",
+  "outputs": {
+    "all_admet_parquet": "data\\stage2_Tier2_2of3\\01_Tier2_ADMET_전체예측_49518개.parquet",
+    "oral_cns_passed_parquet": "data\\stage2_Tier2_2of3\\02_Tier2_CNS_ADMET통과_도킹후보_3386개.parquet",
+    "oral_cns_passed_csv": "data\\stage2_Tier2_2of3\\02_Tier2_CNS_ADMET통과_도킹후보_3386개.csv",
+    "adc_rescue_parquet": "data\\stage2_Tier2_2of3\\03_Tier2_ADCNet용_저BBB_안전풀_135개.parquet",
+    "figure": "data\\stage2_Tier2_2of3\\06_Tier2_ADMET_시각화.png",
+    "results_figure": "results\\figures\\fig2c_tier2_admet.png"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "input_chembl37_total": 2921148,
+  "input_lipinski_pass_rows": 2502039,
+  "pass_cns_mpo_ge_4_0": 1322550,
+  "pass_cns_mpo_ge_4_5": 942302,
+  "pass_cns_mpo_ge_5_0": 572361,
+  "pass_elite_clean_mpo5_pains0_brenk0_qed06_sa4": 345400,
+  "unique_murcko_scaffolds_ge4": 442618,
+  "unique_murcko_scaffolds_elite_clean": 153804,
+  "elite_clean_stats": {
+    "MW_mean": 310.74,
+    "LogP_mean": 2.137,
+    "TPSA_mean": 66.65,
+    "cns_mpo_mean": 5.44,
+    "QED_mean": 0.806,
+    "SA_Score_mean": 2.633
+  },
+  "outputs": {
+    "cns_mpo_ge4_parquet": "data/processed/stage1_cns_mpo_ge4.parquet",
+    "cns_elite_clean_parquet": "data/processed/stage1_cns_elite_clean.parquet",
+    "top1000_diverse_excel": "results/stage1_top1000_cns_elite.xlsx",
+    "reference_drugs_csv": "results/reference_drugs_cns_mpo.csv",
+    "distribution_figure": "results\\figures\\fig2_stage1_cns_mpo_dist.png"
+  }
+}

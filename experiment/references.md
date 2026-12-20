@@ -1,0 +1,17 @@
+# Verified Primary References (Use Exact Numbers `[1]`–`[15]` in Report)
+
+1. Egan, M. F. et al. Randomized Trial of Verubecestat for Mild-to-Moderate Alzheimer's Disease. *N. Engl. J. Med.* 2018, 378(18), 1691–1703.
+2. Dekker, C. et al. Crystal Structure of NLRP3 NACHT Domain With an Inhibitor Defines Mechanism of Inflammasome Inhibition (PDB: 7ALV). *J. Mol. Biol.* 2021, 433(24), 167309.
+3. Kennedy, C. R. et al. A Probe for NLRP3 Inflammasome Inhibitor MCC950 Identifies Carbonic Anhydrase 2 as a Novel Target. *ACS Chem. Biol.* 2021, 16(6), 982–990.
+4. Zdrazil, B. et al. The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. *Nucleic Acids Res.* 2024, 52(D1), D1180–D1192.
+5. Lipinski, C. A. et al. Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings. *Adv. Drug Deliv. Rev.* 2001, 46(1–3), 3–26.
+6. Wager, T. T. et al. Moving beyond rules: the development of a central nervous system multiparameter optimization (CNS MPO) approach to enable alignment of druglike properties. *ACS Chem. Neurosci.* 2010, 1(6), 435–449.
+7. Bemis, G. W. & Murcko, M. A. The properties of known drugs. 1. Molecular frameworks. *J. Med. Chem.* 1996, 39(15), 2887–2893; Kelder, J. et al. Polar molecular surface as a dominating determinant for oral absorption and brain penetration of drugs. *Pharm. Res.* 1999, 16(10), 1514–1519.
+8. Bickerton, G. R. et al. Quantifying the chemical beauty of drugs (QED). *Nat. Chem.* 2012, 4, 90–98; Ertl, P. & Schuffenhauer, A. Estimation of synthetic accessibility score (SA) of drug-like molecules. *J. Cheminform.* 2009, 1, 8.
+9. Swanson, K. et al. ADMET-AI: a machine learning ADMET platform for evaluation of large-scale chemical libraries. *Bioinformatics* 2024, 40(7), btae416.
+10. Trott, O. & Olson, A. J. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function. *J. Comput. Chem.* 2010, 31(2), 455–461; Yu, Y. et al. Uni-Dock: GPU-Accelerated Docking Enables Ultralarge Virtual Screening. *J. Chem. Theory Comput.* 2023, 19(11), 3336–3345.
+11. McNutt, A. T. et al. GNINA 1.0: molecular docking with deep learning. *J. Cheminform.* 2021, 13, 43; Mysinger, M. M. et al. Directory of Useful Decoys, Enhanced (DUD-E). *J. Med. Chem.* 2012, 55(14), 6582–6594.
+12. Loeffler, H. H. et al. Reinvent 4: Modern AI-driven generative molecule design. *J. Cheminform.* 2024, 16, 20.
+13. Daina, A. & Zoete, V. A BOILED-Egg to predict gastrointestinal absorption and brain penetration of small molecules. *ChemMedChem* 2016, 11(11), 1117–1121; Hughes, J. D. et al. Physiochemical drug properties associated with in vivo toxicological outcomes (Pfizer 3/75). *Bioorg. Med. Chem. Lett.* 2008, 18(17), 4872–4875.
+14. Eastman, P. et al. OpenMM 8: Molecular Dynamics Simulation with Machine Learning Potentials. *J. Phys. Chem. B* 2024, 128(1), 109–116; Hopkins, C. W. et al. Long-Time-Step Molecular Dynamics through Hydrogen Mass Repartitioning (4 fs HMR). *J. Chem. Theory Comput.* 2015, 11(4), 1864–1874; Boothroyd, S. et al. Development and Benchmarking of Open Force Field 2.0.0: The Sage Small Molecule Force Field. *J. Chem. Theory Comput.* 2023, 19(11), 3251–3275.
+15. Chen, L. et al. ADCNet: a unified deep learning framework for predicting the activity of antibody-drug conjugates. *Brief. Bioinform.* 2025, 26(3), bbaf228.

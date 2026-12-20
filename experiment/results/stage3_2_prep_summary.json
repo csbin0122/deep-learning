@@ -1,0 +1,16 @@
+{
+  "total_input_candidates": 5018,
+  "group_counts": {
+    "Tier2_Oral": 3386,
+    "Tier1_Oral": 1489,
+    "Tier2_ADC": 135,
+    "Tier1_ADC": 8
+  },
+  "prep_3d_success": 5018,
+  "prep_3d_failed": 0,
+  "pdbqt_files_created": 5018,
+  "receptors_included": 6,
+  "bundle_zip": "data\\stage3_Colab_GPU패키지\\stage3_docking_bundle.zip",
+  "bundle_size_mb": 9.12,
+  "elapsed_seconds": 438.96
+}

@@ -1,0 +1,7 @@
+﻿chembl_id,target,gnina_minimizedAffinity,CNNscore,CNNaffinity,ref_ligand
+,NLRP3,-9.679,0.9756,7.6032,RM5
+,OGA,-7.6508,0.9766,6.3381,NHT
+,RIPK1,-8.7659,0.8374,7.1122,1HX
+,CSF1R,-9.768,0.9949,7.9297,M9T
+,HexB,-7.8291,0.9864,5.8459,IFG
+,cKIT,-14.0025,0.9792,8.6238,STI

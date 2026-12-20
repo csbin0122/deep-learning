@@ -1,0 +1,592 @@
+{
+  "admet_32drug_and_sensitivity": {
+    "n_controls": 32,
+    "cohort_counts": {
+      "CNS_BBB+": 12,
+      "Clinical_DILI+": 6,
+      "Clinical_hERG+": 6,
+      "Peripheral_BBB-": 5,
+      "Peripheral_Pgp+": 3
+    },
+    "bbb_auc_cns_vs_periph": 0.9375,
+    "bbb_sensitivity_ge070_cns": 1.0,
+    "bbb_pgp_specificity_periph": 0.875,
+    "dili_auc_dili_vs_other": 0.8824,
+    "dili_recall_gt050": 0.8333,
+    "herg_auc_herg_vs_periph": 0.9,
+    "herg_recall_gt050": 0.8333,
+    "cohort_means": {
+      "CNS_BBB+": {
+        "BBB_Martins": 0.9498000144958496,
+        "Pgp_Broccatelli": 0.3928000032901764,
+        "DILI": 0.3822000026702881,
+        "hERG": 0.6714000105857849,
+        "AMES": 0.23270000517368317
+      },
+      "Clinical_DILI+": {
+        "BBB_Martins": 0.6225000023841858,
+        "Pgp_Broccatelli": 0.3691999912261963,
+        "DILI": 0.7444000244140625,
+        "hERG": 0.478300005197525,
+        "AMES": 0.3052999973297119
+      },
+      "Clinical_hERG+": {
+        "BBB_Martins": 0.8652999997138977,
+        "Pgp_Broccatelli": 0.7486000061035156,
+        "DILI": 0.40059998631477356,
+        "hERG": 0.843999981880188,
+        "AMES": 0.3734000027179718
+      },
+      "Peripheral_BBB-": {
+        "BBB_Martins": 0.5347999930381775,
+        "Pgp_Broccatelli": 0.02070000022649765,
+        "DILI": 0.09359999746084213,
+        "hERG": 0.2703000009059906,
+        "AMES": 0.08030000329017639
+      },
+      "Peripheral_Pgp+": {
+        "BBB_Martins": 0.7585999965667725,
+        "Pgp_Broccatelli": 0.5974000096321106,
+        "DILI": 0.19599999487400055,
+        "hERG": 0.866100013256073,
+        "AMES": 0.10140000283718109
+      }
+    },
+    "stage2_66339_sensitivity_grid": {
+      "baseline_BBB070_DILI050_hERG050_Pgp050": 4875,
+      "strict_BBB080_DILI040_hERG040_Pgp040": 1924,
+      "relaxed_BBB060_DILI060_hERG060_Pgp060": 9744,
+      "vary_BBB_060": 4982,
+      "vary_BBB_070": 4875,
+      "vary_BBB_080": 4630,
+      "vary_DILI_040": 3055,
+      "vary_DILI_050": 4875,
+      "vary_DILI_060": 7406,
+      "vary_hERG_040": 3418,
+      "vary_hERG_050": 4875,
+      "vary_hERG_060": 6469
+    }
+  },
+  "data_leakage_audit": {
+    "qsar_train_vs_test": {
+      "NLRP3": {
+        "n_train": 723,
+        "n_test": 181,
+        "inchikey14_overlap_train_test": 1,
+        "scaffold_overlap_train_test": 0
+      },
+      "OGA": {
+        "n_train": 572,
+        "n_test": 143,
+        "inchikey14_overlap_train_test": 0,
+        "scaffold_overlap_train_test": 0
+      },
+      "RIPK1": {
+        "n_train": 1842,
+        "n_test": 460,
+        "inchikey14_overlap_train_test": 0,
+        "scaffold_overlap_train_test": 0
+      },
+      "CSF1R": {
+        "n_train": 1770,
+        "n_test": 443,
+        "inchikey14_overlap_train_test": 0,
+        "scaffold_overlap_train_test": 0
+      }
+    },
+    "stage3_top4_vs_qsar6134": [
+      {
+        "chembl_id": "CHEMBL3476787",
+        "strategy": "Strategy3_NLRP3_Neuroinflammation",
+        "in_qsar_6134_chembl_id": false,
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.2771
+      },
+      {
+        "chembl_id": "CHEMBL4908026",
+        "strategy": "Strategy1A_Selective_OGA_vs_HexB",
+        "in_qsar_6134_chembl_id": false,
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.4386
+      },
+      {
+        "chembl_id": "CHEMBL4898135",
+        "strategy": "Strategy1B_Selective_CSF1R_vs_cKIT",
+        "in_qsar_6134_chembl_id": false,
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.3067
+      },
+      {
+        "chembl_id": "CHEMBL3453195",
+        "strategy": "Strategy2_DualTarget_RIPK1+CSF1R",
+        "in_qsar_6134_chembl_id": false,
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.4062
+      }
+    ],
+    "stage4_champions_vs_qsar6134": [
+      {
+        "analog_id": "R4_0094",
+        "mission": "M1_MCC950_Clinical_Rescue",
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.5472
+      },
+      {
+        "analog_id": "R4_0235",
+        "mission": "M2_NLRP3_MultiSeries_Opt",
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.3086
+      },
+      {
+        "analog_id": "R4_2613",
+        "mission": "M3_OGA_Selective_Opt",
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.2615
+      },
+      {
+        "analog_id": "R4_1115",
+        "mission": "M4_CSF1R_Selective_Opt",
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.3036
+      },
+      {
+        "analog_id": "R4_0871",
+        "mission": "M5_Dual_RIPK1_CSF1R_Opt",
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.2857
+      },
+      {
+        "analog_id": "R4_1247",
+        "mission": "M6_NearMiss_Oral_BBB_Rescue",
+        "in_qsar_6134_inchikey14": false,
+        "max_tanimoto_to_qsar_6134": 0.3158
+      }
+    ],
+    "active_decoy_vs_qsar": {
+      "NLRP3": {
+        "n_actives": 30,
+        "n_decoys": 89,
+        "actives_in_qsar_train": 14,
+        "actives_in_qsar_test": 16,
+        "decoys_in_qsar_train": 0,
+        "decoys_in_qsar_all6134": 1
+      },
+      "OGA": {
+        "n_actives": 30,
+        "n_decoys": 87,
+        "actives_in_qsar_train": 26,
+        "actives_in_qsar_test": 4,
+        "decoys_in_qsar_train": 0,
+        "decoys_in_qsar_all6134": 0
+      },
+      "RIPK1": {
+        "n_actives": 30,
+        "n_decoys": 83,
+        "actives_in_qsar_train": 27,
+        "actives_in_qsar_test": 3,
+        "decoys_in_qsar_train": 0,
+        "decoys_in_qsar_all6134": 1
+      },
+      "CSF1R": {
+        "n_actives": 30,
+        "n_decoys": 78,
+        "actives_in_qsar_train": 27,
+        "actives_in_qsar_test": 3,
+        "decoys_in_qsar_train": 0,
+        "decoys_in_qsar_all6134": 0
+      }
+    },
+    "note": "Active/Decoy n=462 evaluates 3D physics/CNN docking (GNINA & Vina, zero training on our QSAR split), whereas Actives were sampled from ChEMBL bioactivity records; Top 4 & 6 Champions overlap with QSAR 6,134 is explicitly audited."
+  },
+  "qsar_bootstrap_ci95": {
+    "NLRP3": {
+      "lgbm_roc_auc_unseen_scaffold": 0.8806,
+      "ci95": [
+        0.8204,
+        0.934
+      ]
+    },
+    "OGA": {
+      "lgbm_roc_auc_unseen_scaffold": 0.7163,
+      "ci95": [
+        0.6309,
+        0.7942
+      ]
+    },
+    "RIPK1": {
+      "lgbm_roc_auc_unseen_scaffold": 0.8953,
+      "ci95": [
+        0.8665,
+        0.9213
+      ]
+    },
+    "CSF1R": {
+      "lgbm_roc_auc_unseen_scaffold": 0.8695,
+      "ci95": [
+        0.8363,
+        0.9005
+      ]
+    }
+  },
+  "active_decoy_bootstrap_ci95": {
+    "NLRP3": {
+      "n_eval": 119,
+      "n_actives": 30,
+      "n_decoys": 89,
+      "gnina": {
+        "auc": 0.7588,
+        "auc_ci95": [
+          0.6487,
+          0.8547
+        ],
+        "ef5": 2.64,
+        "ef5_ci95": [
+          0.64,
+          4.1
+        ],
+        "ef10": 1.98,
+        "ef10_ci95": [
+          0.96,
+          3.19
+        ]
+      },
+      "vina": {
+        "auc": 0.7322,
+        "auc_ci95": [
+          0.6099,
+          0.8443
+        ],
+        "ef5": 2.64,
+        "ef5_ci95": [
+          1.17,
+          4.51
+        ],
+        "ef10": 2.31,
+        "ef10_ci95": [
+          1.32,
+          3.72
+        ]
+      },
+      "delta_auc_gnina_minus_vina": 0.0266,
+      "paired_boot_p_gnina_gt_vina": 0.329
+    },
+    "OGA": {
+      "n_eval": 117,
+      "n_actives": 30,
+      "n_decoys": 87,
+      "gnina": {
+        "auc": 0.7831,
+        "auc_ci95": [
+          0.6651,
+          0.8841
+        ],
+        "ef5": 2.6,
+        "ef5_ci95": [
+          1.39,
+          4.68
+        ],
+        "ef10": 2.93,
+        "ef10_ci95": [
+          1.95,
+          4.18
+        ]
+      },
+      "vina": {
+        "auc": 0.5563,
+        "auc_ci95": [
+          0.426,
+          0.6839
+        ],
+        "ef5": 1.95,
+        "ef5_ci95": [
+          0.61,
+          3.9
+        ],
+        "ef10": 1.95,
+        "ef10_ci95": [
+          0.75,
+          2.87
+        ]
+      },
+      "delta_auc_gnina_minus_vina": 0.2268,
+      "paired_boot_p_gnina_gt_vina": 0.0
+    },
+    "RIPK1": {
+      "n_eval": 113,
+      "n_actives": 30,
+      "n_decoys": 83,
+      "gnina": {
+        "auc": 0.7426,
+        "auc_ci95": [
+          0.6392,
+          0.8382
+        ],
+        "ef5": 2.51,
+        "ef5_ci95": [
+          1.26,
+          4.35
+        ],
+        "ef10": 2.51,
+        "ef10_ci95": [
+          1.21,
+          3.57
+        ]
+      },
+      "vina": {
+        "auc": 0.6687,
+        "auc_ci95": [
+          0.5539,
+          0.7801
+        ],
+        "ef5": 3.14,
+        "ef5_ci95": [
+          1.61,
+          4.71
+        ],
+        "ef10": 2.2,
+        "ef10_ci95": [
+          1.01,
+          3.53
+        ]
+      },
+      "delta_auc_gnina_minus_vina": 0.0739,
+      "paired_boot_p_gnina_gt_vina": 0.1955
+    },
+    "CSF1R": {
+      "n_eval": 108,
+      "n_actives": 30,
+      "n_decoys": 78,
+      "gnina": {
+        "auc": 0.6543,
+        "auc_ci95": [
+          0.5415,
+          0.7631
+        ],
+        "ef5": 2.4,
+        "ef5_ci95": [
+          0.72,
+          3.86
+        ],
+        "ef10": 1.64,
+        "ef10_ci95": [
+          0.6,
+          2.81
+        ]
+      },
+      "vina": {
+        "auc": 0.4979,
+        "auc_ci95": [
+          0.3759,
+          0.6212
+        ],
+        "ef5": 1.2,
+        "ef5_ci95": [
+          0.0,
+          2.25
+        ],
+        "ef10": 0.98,
+        "ef10_ci95": [
+          0.0,
+          2.05
+        ]
+      },
+      "delta_auc_gnina_minus_vina": 0.1564,
+      "paired_boot_p_gnina_gt_vina": 0.018
+    }
+  },
+  "background_docking_control_5006": {
+    "target_distributions": {
+      "NLRP3": {
+        "n": 5006,
+        "mean": -7.349,
+        "sd": 0.696,
+        "median": -7.324,
+        "iqr": [
+          -7.822,
+          -6.849
+        ],
+        "q05": -8.529,
+        "q01": -9.029
+      },
+      "OGA": {
+        "n": 5006,
+        "mean": -7.262,
+        "sd": 0.634,
+        "median": -7.239,
+        "iqr": [
+          -7.682,
+          -6.833
+        ],
+        "q05": -8.31,
+        "q01": -8.861
+      },
+      "RIPK1": {
+        "n": 5006,
+        "mean": -7.528,
+        "sd": 1.067,
+        "median": -7.65,
+        "iqr": [
+          -8.171,
+          -7.067
+        ],
+        "q05": -8.918,
+        "q01": -9.514
+      },
+      "CSF1R": {
+        "n": 5006,
+        "mean": -7.418,
+        "sd": 0.679,
+        "median": -7.375,
+        "iqr": [
+          -7.865,
+          -6.952
+        ],
+        "q05": -8.578,
+        "q01": -9.122
+      }
+    },
+    "top4_vs_background": [
+      {
+        "chembl_id": "CHEMBL3476787",
+        "target": "NLRP3",
+        "vina_dG": -8.932,
+        "bg_mean_sd": "-7.349 +/- 0.696",
+        "z_score": -2.27,
+        "top_percentile_pct": 1.52
+      },
+      {
+        "chembl_id": "CHEMBL4908026",
+        "target": "OGA",
+        "vina_dG": -8.617,
+        "bg_mean_sd": "-7.262 +/- 0.634",
+        "z_score": -2.14,
+        "top_percentile_pct": 1.96
+      },
+      {
+        "chembl_id": "CHEMBL4898135",
+        "target": "CSF1R",
+        "vina_dG": -8.868,
+        "bg_mean_sd": "-7.418 +/- 0.679",
+        "z_score": -2.13,
+        "top_percentile_pct": 2.26
+      },
+      {
+        "chembl_id": "CHEMBL3453195",
+        "target": "RIPK1",
+        "vina_dG": -9.104,
+        "bg_mean_sd": "-7.528 +/- 1.067",
+        "z_score": -1.48,
+        "top_percentile_pct": 3.16
+      },
+      {
+        "chembl_id": "CHEMBL3453195",
+        "target": "CSF1R",
+        "vina_dG": -8.625,
+        "bg_mean_sd": "-7.418 +/- 0.679",
+        "z_score": -1.78,
+        "top_percentile_pct": 4.51
+      }
+    ]
+  },
+  "reinvent4_20seed_variability": {
+    "n_seeds": 20,
+    "seeds_with_safe_pass_ge1": 19,
+    "seeds_safety_improved": 16,
+    "seeds_binding_improved": 7,
+    "n_generated_docked_per_seed": {
+      "mean": 25.0,
+      "sd": 0.0,
+      "median": 25.0,
+      "iqr": [
+        25.0,
+        25.0
+      ],
+      "min": 25.0,
+      "max": 25.0
+    },
+    "n_strict_safe_pass_per_seed": {
+      "mean": 7.2,
+      "sd": 4.3237,
+      "median": 7.0,
+      "iqr": [
+        5.0,
+        8.25
+      ],
+      "min": 0.0,
+      "max": 20.0
+    },
+    "pass_rate_pct_per_seed": {
+      "mean": 28.8,
+      "sd": 17.295,
+      "median": 28.0,
+      "iqr": [
+        20.0,
+        33.0
+      ],
+      "min": 0.0,
+      "max": 80.0
+    },
+    "delta_binding": {
+      "mean": -0.0476,
+      "sd": 0.4247,
+      "median": -0.1095,
+      "iqr": [
+        -0.2887,
+        0.236
+      ],
+      "min": -1.07,
+      "max": 0.771
+    },
+    "delta_safety": {
+      "mean": 0.0308,
+      "sd": 0.0515,
+      "median": 0.0326,
+      "iqr": [
+        0.0018,
+        0.0422
+      ],
+      "min": -0.0349,
+      "max": 0.2074
+    },
+    "tanimoto_to_parent": {
+      "mean": 0.6472,
+      "sd": 0.1223,
+      "median": 0.634,
+      "iqr": [
+        0.5821,
+        0.739
+      ],
+      "min": 0.4638,
+      "max": 0.8864
+    }
+  },
+  "reproducibility_inventory": {
+    "local_env": {
+      "os": "Windows 10",
+      "python": "3.11.18",
+      "conda_env": "ad-drug",
+      "rdkit": "2026.09.2",
+      "lightgbm": "4.7.0",
+      "scikit_learn": "1.9.1",
+      "pandas": "3.1.1",
+      "numpy": "2.4.6",
+      "matplotlib": "3.11.2",
+      "torch": "2.15.0+cpu",
+      "admet_ai": "2.0.x (Chemprop GNN 41-endpoint)"
+    },
+    "colab_gpu_env": {
+      "gpu": "NVIDIA Tesla T4 (16 GB VRAM, Google Colab Free)",
+      "unidock": "Uni-Dock v1.2.0 (search_mode=detail, exhaustiveness=512)",
+      "gnina": "GNINA v1.3.3 (CUDA 12.8; Stage 3 exh=16 num_modes=5 seed=42; Stage 4 --minimize)",
+      "reinvent4": "REINVENT 4.9.34 (Python 3.11 env; mol2mol_medium_similarity + mol2mol_similarity priors, Zenodo 15641297)",
+      "openmm_md": "OpenMM 8.x (OpenCL Tesla T4; AMBER14-SB + OpenFF 2.1.0 Sage SMIRNOFF + TIP3P + 0.15 M NaCl, dt=4 fs HMR 4.0 amu, 300 K, 1 bar NPT, 5.0 ns, 250 frames)"
+    },
+    "random_seeds_and_report": {
+      "docking_qsar_bootstrap_seed": 42,
+      "report_llm": "Upstage Solar Pro 4 (upstage/solar-pro4, reasoning_effort=medium via OpenCode)",
+      "report_skill_version": "v2.2 (skill/SKILL.md)",
+      "report_validator": "experiment/scripts/validate_report.py",
+      "report_renderer": "experiment/scripts/render_report_pdf_docx.py (exact 11pt A4 PDF & DOCX)"
+    }
+  }
+}
